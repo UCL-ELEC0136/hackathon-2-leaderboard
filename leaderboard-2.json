@@ -1,1 +1,20 @@
-{"round": 0, "teams": {}}
+{
+ "round": 1,
+ "teams": {
+  "Team 2": {
+   "repo": "hackathon-2-test-group-2",
+   "sha": "65b7bd398e898ce696eaefe2164c2b14f35421b8",
+   "committed": "2026-12-10T19:06:27Z",
+   "final": true,
+   "graded": "2026-12-14T17:58:08+00:00",
+   "total": 0,
+   "marks": {},
+   "accuracy": null,
+   "median_s": null,
+   "errors": [
+    "grader failed:  else None)\n           ^^^^^^^^^^^^^^^^^^^^^^"
+   ]
+  }
+ },
+ "updated": "2026-12-14T17:58:08+00:00"
+}
