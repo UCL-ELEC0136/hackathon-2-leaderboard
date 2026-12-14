@@ -1,5 +1,5 @@
 {
- "round": 1,
+ "round": 2,
  "teams": {
   "Team 1": {
    "repo": "hackathon-2-test-group-1",
@@ -18,5 +18,5 @@
    "errors": []
   }
  },
- "updated": "2026-12-14T18:16:14+00:00"
+ "updated": "2026-12-14T18:16:39+00:00"
 }
