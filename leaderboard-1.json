@@ -6,16 +6,17 @@
    "sha": "b6ba60f3fb88eada0ec0076fc2820a665e337d66",
    "committed": "2026-12-10T19:06:20Z",
    "final": true,
-   "graded": "2026-12-14T17:57:41+00:00",
-   "total": 0,
-   "marks": {},
-   "accuracy": null,
-   "median_s": null,
-   "errors": [
-    "grader failed:  else None)\n           ^^^^^^^^^^^^^^^^^^^^^^"
-   ]
+   "graded": "2026-12-14T18:03:58+00:00",
+   "total": 97.0,
+   "marks": {
+    "accuracy": 70.0,
+    "latency": 10.0,
+    "code quality": 17.0
+   },
+   "accuracy": 0.75,
+   "median_s": 0.71,
+   "errors": []
   }
  },
- "updated": "2026-12-14T17:57:48+00:00",
- "final": true
+ "updated": "2026-12-14T18:03:58+00:00"
 }
