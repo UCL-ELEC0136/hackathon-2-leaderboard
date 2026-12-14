@@ -5,8 +5,8 @@
    "repo": "hackathon-2-test-group-2",
    "sha": "65b7bd398e898ce696eaefe2164c2b14f35421b8",
    "committed": "2026-12-10T19:06:27Z",
-   "final": true,
-   "graded": "2026-12-14T18:04:27+00:00",
+   "final": false,
+   "graded": "2026-12-14T18:15:48+00:00",
    "total": 59.6,
    "marks": {
     "accuracy": 33.9,
@@ -14,10 +14,9 @@
     "code quality": 15.7
    },
    "accuracy": 0.333,
-   "median_s": 0.47,
+   "median_s": 0.49,
    "errors": []
   }
  },
- "updated": "2026-12-14T18:04:30+00:00",
- "final": true
+ "updated": "2026-12-14T18:15:48+00:00"
 }
