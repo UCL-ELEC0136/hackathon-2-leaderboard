@@ -6,16 +6,21 @@
    "sha": "d1bc208cfe9a433387d3ad55367709e683b37eb8",
    "committed": "2026-12-10T19:06:35Z",
    "final": true,
-   "graded": "2026-12-14T17:57:57+00:00",
-   "total": 0,
-   "marks": {},
-   "accuracy": null,
-   "median_s": null,
+   "graded": "2026-12-14T18:02:26+00:00",
+   "total": 15.8,
+   "marks": {
+    "accuracy": 0.0,
+    "latency": 10.0,
+    "code quality": 15.8,
+    "committed token": -10.0
+   },
+   "accuracy": 0.0,
+   "median_s": 0.0,
    "errors": [
-    "grader failed:  else None)\n           ^^^^^^^^^^^^^^^^^^^^^^"
+    "48 answers raised an error",
+    "an API token is in the history"
    ]
   }
  },
- "updated": "2026-12-14T17:58:00+00:00",
- "final": true
+ "updated": "2026-12-14T18:02:26+00:00"
 }
