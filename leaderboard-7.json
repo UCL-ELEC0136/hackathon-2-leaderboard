@@ -1,24 +1,22 @@
 {
- "round": 112,
+ "round": 113,
  "teams": {
   "Team 7": {
    "repo": "elec0136-26-27-8-hackathon-2-group-7",
-   "sha": "cb3844800a8ebebf1d0272c0aa27c528f83f3fec",
-   "committed": "2026-12-15T11:48:19Z",
+   "sha": "29c6cb36301acffc9a2d6bb481e913e37f924455",
+   "committed": "2026-12-15T11:57:47Z",
    "final": false,
-   "graded": "2026-12-15T11:50:50+00:00",
-   "total": 17.9,
+   "graded": "2026-12-15T12:01:46+00:00",
+   "total": 28.9,
    "marks": {
     "accuracy": 0.0,
-    "latency": 0.0,
-    "code quality": 17.9
+    "latency": 9.8,
+    "code quality": 19.1
    },
    "accuracy": 0.0,
-   "median_s": 10.0,
-   "errors": [
-    "cannot load assistant.py: ^^^^^^^^^^\n  File \"/opt/hostedtool"
-   ]
+   "median_s": 1.09,
+   "errors": []
   }
  },
- "updated": "2026-12-15T11:57:27+00:00"
+ "updated": "2026-12-15T12:01:46+00:00"
 }
