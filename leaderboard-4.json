@@ -1,5 +1,22 @@
 {
- "round": 62,
- "teams": {},
- "updated": "2026-12-15T10:15:46+00:00"
+ "round": 63,
+ "teams": {
+  "Team 4": {
+   "repo": "elec0136-26-27-8-hackathon-2-group-4",
+   "sha": "02b6106fac8b926aa8106dfd544576c7b58a1470",
+   "committed": "2026-12-15T10:17:41Z",
+   "final": false,
+   "graded": "2026-12-15T10:20:18+00:00",
+   "total": 24.7,
+   "marks": {
+    "accuracy": 0.0,
+    "latency": 9.0,
+    "code quality": 15.7
+   },
+   "accuracy": 0.0,
+   "median_s": 1.39,
+   "errors": []
+  }
+ },
+ "updated": "2026-12-15T10:20:18+00:00"
 }
