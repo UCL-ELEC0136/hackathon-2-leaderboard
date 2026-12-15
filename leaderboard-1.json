@@ -21,18 +21,18 @@
    "repo": "elec0136-26-27-8-hackathon-2-group-9",
    "sha": "f54642c8bd2e944f16bfd65f7db6c4654b472a37",
    "committed": "2026-12-15T11:51:41Z",
-   "final": false,
-   "graded": "2026-12-15T11:54:57+00:00",
-   "total": 100.0,
+   "final": true,
+   "graded": "2026-12-15T12:28:03+00:00",
+   "total": 89.6,
    "marks": {
-    "accuracy": 70.0,
-    "latency": 10.0,
+    "accuracy": 59.8,
+    "latency": 9.8,
     "code quality": 20.0
    },
    "accuracy": 0.854,
-   "median_s": 0.97,
+   "median_s": 1.09,
    "errors": []
   }
  },
- "updated": "2026-12-15T12:25:28+00:00"
+ "updated": "2026-12-15T12:28:03+00:00"
 }
