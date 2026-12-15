@@ -1,38 +1,22 @@
 {
- "round": 121,
+ "round": 122,
  "teams": {
   "Team 4": {
    "repo": "elec0136-26-27-8-hackathon-2-group-4",
    "sha": "f235cbad966927eb132b459ecf04cc276ff846ac",
    "committed": "2026-12-15T11:59:41Z",
-   "final": false,
-   "graded": "2026-12-15T12:03:06+00:00",
-   "total": 97.5,
+   "final": true,
+   "graded": "2026-12-15T12:23:50+00:00",
+   "total": 76.8,
    "marks": {
-    "accuracy": 68.8,
+    "accuracy": 48.1,
     "latency": 10.0,
     "code quality": 18.7
    },
    "accuracy": 0.688,
-   "median_s": 0.53,
-   "errors": []
-  },
-  "Team 12": {
-   "repo": "elec0136-26-27-8-hackathon-2-group-12",
-   "sha": "eebf79041bb9a624956a986ee19b6141613b7106",
-   "committed": "2026-12-15T10:32:10Z",
-   "final": false,
-   "graded": "2026-12-15T10:35:10+00:00",
-   "total": 24.7,
-   "marks": {
-    "accuracy": 0.0,
-    "latency": 9.0,
-    "code quality": 15.7
-   },
-   "accuracy": 0.0,
-   "median_s": 1.4,
+   "median_s": 0.44,
    "errors": []
   }
  },
- "updated": "2026-12-15T12:19:35+00:00"
+ "updated": "2026-12-15T12:23:50+00:00"
 }
